@@ -1,0 +1,25 @@
+# Sensitive files
+.env
+*.csv
+*.xlsx
+skipped_companies.txt
+Owais_Junaidi_Resume.pdf
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
